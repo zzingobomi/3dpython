@@ -1,0 +1,22 @@
+[project]
+name = "3dpython"
+version = "0.1.0"
+description = ""
+requires-python = ">=3.11"
+
+dependencies = [
+    "numpy",
+    "pandas",
+    "matplotlib",
+    "open3d",
+    "jupyter",
+    "notebook",
+    "ipykernel",
+    "torch",
+    "torchvision",
+]
+
+[tool.uv]
+index-url = [
+    "https://download.pytorch.org/whl/cu118",    
+]
